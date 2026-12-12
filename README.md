@@ -1,7 +1,7 @@
 # 📊 Nykaa Sales & Customer Analysis Dashboard | Power BI
 
 
-![Nykaa Power BI Dashboard](Screenshot 2026-12-12 193613.png)
+![Nykaa Power BI Dashboard](<Screenshot 2026-12-12 193613.png>)
 
 ## 📌 Project Overview
 
